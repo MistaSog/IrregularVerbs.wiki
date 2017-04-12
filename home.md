@@ -15,3 +15,5 @@
 Заранее созданный текстовый файл с неправильными глаголами.
 ## 6. Исполнители проекта
 Студенты группы ИП-612: [Чудаков Василий](https://github.com/mistasog), [Белов Владислав](https://github.com/vvlvdyvboy), [Шкурин Иван](https://github.com/forgottenx).
+
+![Всем здоровья](http://68.media.tumblr.com/17931a2d86674586019059d9290c656a/tumblr_ok2zdzVyJK1u4r0sso1_1280.jpg)
