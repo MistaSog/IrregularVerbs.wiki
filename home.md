@@ -14,5 +14,7 @@
 ## 5. Чтение исходных данных извне программы
 Заранее созданный текстовый файл с неправильными глаголами.
 ## 6. Исполнители проекта
-Студенты группы ИП-612: [Чудаков Василий](https://github.com/mistasog), [Белов Владислав](https://github.com/vvlvdyvboy), [Шкурин Иван](https://github.com/forgottenx).
+Студенты группы ИП-612:1.  [Чудаков Василий](https://github.com/mistasog)![](http://68.media.tumblr.com/dea398359cc3401668a40d0564505900/tumblr_oejlm6NEtY1u4r0sso1_1280.jpg) 
+2. [Белов Владислав](https://github.com/vvlvdyvboy)![](http://68.media.tumblr.com/08fcc17f148ca986a51324a6d59a7a21/tumblr_o57vakFZZo1u4r0sso1_1280.jpg) 
+3. [Шкурин Иван](https://github.com/forgottenx) ![](http://68.media.tumblr.com/eb0b1d0d2088fe843e25c4fd9524124e/tumblr_ny5o48nYun1u4r0sso1_1280.jpg)
 
